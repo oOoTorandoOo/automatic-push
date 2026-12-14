@@ -1,0 +1,356 @@
+{
+    "easycom": {
+        "autoscan": true,
+        "custom": {
+            "^(?!z-paging-refresh|z-paging-load-more)z-paging(.*)": "z-paging/components/z-paging$1/z-paging$1.vue",
+            "^w-(.*)": "@/components/widgets/$1/$1.vue",
+            "^u-(.*)": "uview-plus/components/u-$1/u-$1.vue",
+            "^up-(.*)": "uview-plus/components/u-$1/u-$1.vue",
+            "^xbg-(.*)": "@/components/xbg/xbg-$1.vue"
+        }
+    },
+    "pages": [
+        {
+            "path": "pages/select/index",
+            "style": {
+                "navigationBarTitleText": "选品",
+                "navigationStyle": "custom",
+                "navigationBarBackgroundColor": "#FAFAFA",
+                "backgroundColor": "#FAFAFA",
+                "disableScroll": true
+            }
+        },
+        {
+            "path": "pages/create/index",
+            "style": {
+                "navigationBarTitleText": "创作",
+                "navigationStyle": "custom",
+                "navigationBarBackgroundColor": "#FAFAFA",
+                "backgroundColor": "#FAFAFA",
+                "disableScroll": true
+            }
+        },
+        {
+            "path": "pages/publish/index",
+            "style": {
+                "navigationBarTitleText": "发布",
+                "navigationStyle": "custom",
+                "navigationBarBackgroundColor": "#FAFAFA",
+                "backgroundColor": "#FAFAFA",
+                "disableScroll": true
+            }
+        },
+        {
+            "path": "pages/mine/index",
+            "style": {
+                "navigationBarTitleText": "我的",
+                "navigationStyle": "custom",
+                "navigationBarBackgroundColor": "#FAFAFA",
+                "backgroundColor": "#FAFAFA",
+                "disableScroll": true
+            }
+        },
+        {
+            "path": "pages/create/compose",
+            "style": {
+                "navigationBarTitleText": "创作",
+                "navigationStyle": "custom",
+                "navigationBarBackgroundColor": "#FAFAFA",
+                "backgroundColor": "#FAFAFA",
+                "disableScroll": true
+            }
+        },
+        {
+            "path": "pages/create/add",
+            "style": {
+                "navigationBarTitleText": "添加素材",
+                "navigationStyle": "custom",
+                "navigationBarBackgroundColor": "#FAFAFA",
+                "backgroundColor": "#FAFAFA",
+                "disableScroll": true
+            }
+        },
+        {
+            "path": "pages/create/ai-config",
+            "style": {
+                "navigationBarTitleText": "AI 配置",
+                "navigationStyle": "custom",
+                "navigationBarBackgroundColor": "#FAFAFA",
+                "backgroundColor": "#FAFAFA",
+                "disableScroll": true
+            }
+        },
+        {
+            "path": "pages/publish/detail",
+            "style": {
+                "navigationBarTitleText": "发布详情",
+                "navigationStyle": "custom",
+                "navigationBarBackgroundColor": "#FAFAFA",
+                "backgroundColor": "#FAFAFA",
+                "disableScroll": true
+            }
+        },
+        {
+            "path": "pages/publish/preview",
+            "style": {
+                "navigationBarTitleText": "预览",
+                "navigationStyle": "custom",
+                "navigationBarBackgroundColor": "#FAFAFA",
+                "backgroundColor": "#FAFAFA",
+                "disableScroll": true
+            }
+        },
+        {
+            "path": "pages/publish/queue",
+            "style": {
+                "navigationBarTitleText": "队列",
+                "navigationStyle": "custom",
+                "navigationBarBackgroundColor": "#FAFAFA",
+                "backgroundColor": "#FAFAFA",
+                "disableScroll": true
+            }
+        },
+        {
+            "path": "pages/mine/sources",
+            "style": {
+                "navigationBarTitleText": "我的订阅",
+                "navigationStyle": "custom",
+                "navigationBarBackgroundColor": "#FAFAFA",
+                "backgroundColor": "#FAFAFA",
+                "disableScroll": true
+            }
+        },
+        {
+            "path": "pages/mine/source-edit",
+            "style": {
+                "navigationBarTitleText": "内容源",
+                "navigationStyle": "custom",
+                "navigationBarBackgroundColor": "#FAFAFA",
+                "backgroundColor": "#FAFAFA",
+                "disableScroll": true
+            }
+        },
+        {
+            "path": "pages/mine/bindings",
+            "style": {
+                "navigationBarTitleText": "我的绑定",
+                "navigationStyle": "custom",
+                "navigationBarBackgroundColor": "#FAFAFA",
+                "backgroundColor": "#FAFAFA",
+                "disableScroll": true
+            }
+        },
+        {
+            "path": "pages/mine/settings",
+            "style": {
+                "navigationBarTitleText": "设置",
+                "navigationStyle": "custom",
+                "navigationBarBackgroundColor": "#FAFAFA",
+                "backgroundColor": "#FAFAFA",
+                "disableScroll": true
+            }
+        },
+        {
+            "path": "pages/mine/plans",
+            "style": {
+                "navigationBarTitleText": "会员订阅",
+                "navigationStyle": "custom",
+                "navigationBarBackgroundColor": "#FAFAFA",
+                "backgroundColor": "#FAFAFA",
+                "disableScroll": true
+            }
+        },
+        {
+            "path": "pages/mine/help",
+            "style": {
+                "navigationBarTitleText": "帮助",
+                "navigationStyle": "custom",
+                "navigationBarBackgroundColor": "#FAFAFA",
+                "backgroundColor": "#FAFAFA",
+                "disableScroll": true
+            }
+        },
+        {
+            "path": "pages/mine/about",
+            "style": {
+                "navigationBarTitleText": "关于",
+                "navigationStyle": "custom",
+                "navigationBarBackgroundColor": "#FAFAFA",
+                "backgroundColor": "#FAFAFA",
+                "disableScroll": true
+            }
+        },
+        {
+            "path": "pages/mine/messages",
+            "style": {
+                "navigationBarTitleText": "消息与公告",
+                "navigationStyle": "custom",
+                "navigationBarBackgroundColor": "#FAFAFA",
+                "backgroundColor": "#FAFAFA",
+                "disableScroll": true
+            }
+        },
+        {
+            "path": "packages/pages/login/login",
+            "style": {
+                "navigationBarTitleText": "登录"
+            }
+        },
+        {
+            "path": "packages/pages/register/register",
+            "style": {
+                "navigationBarTitleText": "注册"
+            }
+        },
+        {
+            "path": "packages/pages/forget_pwd/forget_pwd",
+            "style": {
+                "navigationBarTitleText": "忘记密码"
+            }
+        },
+        {
+            "path": "packages/pages/bind_mobile/bind_mobile",
+            "style": {
+                "navigationBarTitleText": "绑定手机号"
+            }
+        },
+        {
+            "path": "packages/pages/change_password/change_password",
+            "style": {
+                "navigationBarTitleText": "修改密码"
+            }
+        },
+        {
+            "path": "packages/pages/customer_service/customer_service",
+            "style": {
+                "navigationBarTitleText": "联系客服"
+            }
+        },
+        {
+            "path": "packages/pages/as_us/as_us",
+            "style": {
+                "navigationBarTitleText": "关于我们"
+            }
+        },
+        {
+            "path": "packages/pages/agreement/agreement",
+            "style": {
+                "navigationBarTitleText": "协议"
+            }
+        },
+        {
+            "path": "packages/pages/agreement/service_agreement",
+            "style": {
+                "navigationBarTitleText": "服务协议"
+            }
+        },
+        {
+            "path": "packages/pages/agreement/privacy_agreement",
+            "style": {
+                "navigationBarTitleText": "隐私政策"
+            }
+        },
+        {
+            "path": "packages/pages/agreement/terms",
+            "style": {
+                "navigationBarTitleText": "服务条款"
+            }
+        },
+        {
+            "path": "packages/pages/notice/index",
+            "style": {
+                "navigationBarTitleText": "系统公告"
+            }
+        },
+        {
+            "path": "packages/pages/feedback/index",
+            "style": {
+                "navigationBarTitleText": "意见反馈"
+            }
+        },
+        {
+            "path": "packages/pages/feedback/success",
+            "style": {
+                "navigationBarTitleText": "反馈成功"
+            }
+        },
+        {
+            "path": "packages2/pages/user/user",
+            "style": {
+                "navigationBarTitleText": "个人中心"
+            }
+        },
+        {
+            "path": "packages2/pages/user/about",
+            "style": {
+                "navigationBarTitleText": "关于我们",
+                "navigationBarBackgroundColor": "#FFFFFF"
+            }
+        },
+        {
+            "path": "packages2/pages/user_set/user_set",
+            "style": {
+                "navigationBarTitleText": "个人设置"
+            }
+        },
+        {
+            "path": "packages2/pages/user_data/user_data",
+            "style": {
+                "navigationBarTitleText": "个人资料"
+            }
+        },
+        {
+            "path": "packages2/pages/payment/cashier",
+            "style": {
+                "navigationBarTitleText": "收银台",
+                "backgroundColor": "#FAFAFA"
+            }
+        },
+        {
+            "path": "packages2/pages/payment/success",
+            "style": {
+                "navigationBarTitleText": "支付成功",
+                "backgroundColor": "#FAFAFA"
+            }
+        },
+        {
+            "path": "pages/webview/webview"
+        },
+        {
+            "path": "pages/empty/empty",
+            "style": {
+                "navigationStyle": "custom",
+                "navigationBarTitleText": ""
+            }
+        },
+        {
+            "path": "uni_modules/vk-uview-ui/components/u-avatar-cropper/u-avatar-cropper",
+            "style": {
+                "navigationBarTitleText": "头像裁剪",
+                "navigationBarBackgroundColor": "#000000"
+            }
+        }
+    ],
+    "globalStyle": {
+        "navigationBarTextStyle": "black",
+        "navigationBarTitleText": "小白鸽",
+        "navigationBarBackgroundColor": "#FAFAFA",
+        "backgroundColor": "#FAFAFA",
+        "h5": {
+            "navigationStyle": "custom"
+        },
+        "usingComponents": {
+            "u-loading": "/uni_modules/vk-uview-ui/components/u-loading/u-loading"
+        }
+    },
+    "condition": {
+        "current": 0,
+        "list": [
+            {
+                "name": "小白鸽",
+                "path": "pages/select/index",
+                "query": ""
+            }
+        ]
+    }
+}

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.yshan.push.mapper.PlanMapper">
+
+  <resultMap id="planMap" type="com.yshan.push.entity.Plan">
+                  <id property="id" column="id"/>
+                        <result property="planCode" column="plan_code"/>
+                        <result property="planName" column="plan_name"/>
+                        <result property="planType" column="plan_type"/>
+                        <result property="periodType" column="period_type"/>
+                        <result property="periodValue" column="period_value"/>
+                        <result property="quotaAccount" column="quota_account"/>
+                        <result property="quotaPublishMonth" column="quota_publish_month"/>
+                        <result property="quotaAiMonth" column="quota_ai_month"/>
+                        <result property="quotaSource" column="quota_source"/>
+                        <result property="priceAmount" column="price_amount"/>
+                        <result property="discount" column="discount"/>
+                        <result property="discountPrice" column="discount_price"/>
+                        <result property="ipaCode" column="ipa_code"/>
+                        <result property="content" column="content"/>
+                        <result property="currency" column="currency"/>
+                        <result property="sortOrder" column="sort_order"/>
+                        <result property="status" column="status"/>
+                        <result property="remark" column="remark"/>
+                        <result property="createdTime" column="created_time"/>
+                        <result property="updatedTime" column="updated_time"/>
+                        <result property="deleteMark" column="delete_mark"/>
+            </resultMap>
+</mapper>

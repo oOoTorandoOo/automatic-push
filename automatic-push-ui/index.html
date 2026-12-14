@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8" />
+    <script>
+        var coverSupport = 'CSS' in window && typeof CSS.supports === 'function' && (CSS.supports('top: env(a)') ||
+            CSS.supports('top: constant(a)'))
+        document.write(
+            '<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0' +
+            (coverSupport ? ', viewport-fit=cover' : '') + '" />')
+    </script>
+
+    <!-- Favicon -->
+    <link rel="icon" href="static/images/favicon.ico" type="image/x-icon" />
+    <link rel="shortcut icon" href="static/images/favicon.ico" type="image/x-icon" />
+
+    <!-- SEO 优化 -->
+    <title>小白鸽</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" />
+    <meta name="description" content="专业的交易辅助工具,提供实时技术面分析、交易策略信号提醒、基本面研究、行情分析和宏观经济解读。帮助投资者做出更明智的交易决策。" />
+    <meta name="keywords" content="交易辅助工具,技术分析,基本面分析,交易信号,策略提醒,行情分析,宏观解读,量化交易,CTP,期货交易,股票分析" />
+    <meta name="author" content="YCTP Trading" />
+    <meta name="robots" content="index,follow" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="小白鸽" />
+    <meta property="og:description" content="专业的交易辅助工具,提供实时技术面分析、交易策略信号提醒、基本面研究、行情分析和宏观经济解读。" />
+    <meta property="og:image" content="/static/images/logo/logo.png" />
+    <meta property="og:url" content="http://m.signalhive.com.cn" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="小白鸽" />
+    <meta name="twitter:description" content="专业的交易辅助工具,提供实时技术面分析、交易策略信号提醒、基本面研究、行情分析和宏观经济解读。" />
+    <meta name="twitter:image" content="static/images/logo/logo.png" />
+
+    <!-- 其他 SEO 标签 -->
+    <meta name="theme-color" content="#1890ff" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+    <meta name="apple-mobile-web-app-title" content="交易助手" />
+    <link rel="apple-touch-icon" href="static/images/logo/logo.png" />
+
+    <!-- 结构化数据 (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "小白鸽",
+      "applicationCategory": "FinanceApplication",
+      "description": "专业的交易辅助工具,提供实时技术面分析、交易策略信号提醒、基本面研究、行情分析和宏观经济解读。",
+      "operatingSystem": "Web, iOS, Android",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "CNY"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "ratingCount": "1000"
+      }
+    }
+    </script>
+
+    <!--preload-links-->
+    <!--app-context-->
+</head>
+
+<body>
+    <div id="app"><!--app-html--></div>
+    <script type="module" src="/src/main.ts"></script>
+</body>
+
+</html>

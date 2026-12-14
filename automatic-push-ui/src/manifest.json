@@ -1,0 +1,279 @@
+{
+    "name" : "小白鸽",
+    "appid" : "__UNI__4E70923",
+    "description" : "提供技术面和基本面分析的交易辅助工具",
+    "versionName" : "1.0.6",
+    "versionCode" : 157,
+    "transformPx" : false,
+    /* 5+App特有相关 */
+    "app-plus" : {
+        "usingComponents" : true,
+        "nvueStyleCompiler" : "uni-app",
+        "compilerVersion" : 3,
+        "splashscreen" : {
+            "alwaysShowBeforeRender" : true,
+            "waiting" : true,
+            "autoclose" : true,
+            "delay" : 0
+        },
+        // "nvue": { //可选，JSON对象，nvue页面相关配置  
+        //     "flex-direction": "row" //可选，字符串类型，nvue页面的flex-direction默认值，可取值row、row-reverse、column、column-reverse  
+        // },
+        /* 模块配置 */
+        "modules" : {
+            "Payment" : {},
+            "Camera" : {},
+            "Push" : {},
+            "OAuth" : {},
+            "Share" : {}
+        },
+        /* 应用发布信息 */
+        "distribute" : {
+            /* android打包配置 */
+            "android" : {
+                "packagename" : "net.yshan.signalhive",
+                "permissions" : [
+                    "<uses-permission android:name=\"android.permission.CHANGE_NETWORK_STATE\"/>",
+                    "<uses-permission android:name=\"android.permission.MOUNT_UNMOUNT_FILESYSTEMS\"/>",
+                    "<uses-permission android:name=\"android.permission.VIBRATE\"/>",
+                    "<uses-permission android:name=\"android.permission.READ_LOGS\"/>",
+                    "<uses-permission android:name=\"android.permission.ACCESS_WIFI_STATE\"/>",
+                    "<uses-feature android:name=\"android.hardware.camera.autofocus\"/>",
+                    "<uses-permission android:name=\"android.permission.ACCESS_NETWORK_STATE\"/>",
+                    "<uses-permission android:name=\"android.permission.CAMERA\"/>",
+                    "<uses-permission android:name=\"android.permission.READ_PHONE_STATE\"/>",
+                    "<uses-permission android:name=\"android.permission.CHANGE_WIFI_STATE\"/>",
+                    "<uses-permission android:name=\"android.permission.WAKE_LOCK\"/>",
+                    "<uses-permission android:name=\"android.permission.FLASHLIGHT\"/>",
+                    "<uses-feature android:name=\"android.hardware.camera\"/>",
+                    "<uses-permission android:name=\"android.permission.WRITE_SETTINGS\"/>"
+                ],
+                "minSdkVersion" : 21,
+                "targetSdkVersion" : 30,
+                "schemes" : "signalhive",
+                "excludePermissions" : [
+                    "<uses-permission android:name=\"android.permission.READ_EXTERNAL_STORAGE\"/>",
+                    "<uses-permission android:name=\"android.permission.WRITE_EXTERNAL_STORAGE\"/>"
+                ]
+            },
+            /* ios打包配置 */
+            "ios" : {
+                "deploymentTarget" : "15.0",
+                "dSYMs" : false,
+                "privacyRegisterMode" : "manual",
+                "idfa" : false,
+                "privacyDescription" : {
+                    "NSPhotoLibraryUsageDescription" : "用于修改头像时，从您的相册选择图片作为头像。仅在您主动选择后上传该图片，不会读取或上传整个相册。",
+                    "NSCameraUsageDescription" : "用于修改头像时拍摄照片作为头像。仅在您主动拍摄并确认后上传。",
+                    "NSPhotoLibraryAddUsageDescription" : "用于将您确认后的头像保存到相册（如您主动执行保存操作）。"
+                },
+                "capabilities" : {
+                    "entitlements" : {
+                        "com.apple.developer.associated-domains" : [ "applinks:gateway.signalhive.com.cn" ]
+                    }
+                },
+                "urltypes" : "signalhive"
+            },
+            /* SDK配置 */
+            "sdkConfigs" : {
+                "push" : {
+                    "unipush" : {
+                        "version" : "2",
+                        "offline" : true,
+                        "icons" : {
+                            "small" : {
+                                "hdpi" : "icons/36x36.png",
+                                "mdpi" : "icons/24x24.png",
+                                "ldpi" : "icons/18x18.png",
+                                "xhdpi" : "icons/48x48.png",
+                                "xxhdpi" : "icons/72x72.png"
+                            }
+                        },
+                        "hms" : {},
+                        "honor" : {},
+                        "vivo" : {}
+                    }
+                },
+                "payment" : {
+                    "appleiap" : {},
+                    "alipay" : {
+                        "__platform__" : [ "ios", "android" ]
+                    },
+                    "weixin" : {
+                        "__platform__" : [ "ios", "android" ],
+                        "appid" : "wx6117c51e4cc9d8fb",
+                        "UniversalLinks" : "https://gateway.signalhive.com.cn/app/"
+                    }
+                },
+                "oauth" : {
+                    "apple" : {},
+                    "weixin" : {
+                        "appid" : "wx6117c51e4cc9d8fb",
+                        "UniversalLinks" : "https://gateway.signalhive.com.cn/app/"
+                    }
+                },
+                "share" : {
+                    "weixin" : {
+                        "appid" : "wx6117c51e4cc9d8fb",
+                        "UniversalLinks" : "https://gateway.signalhive.com.cn/app/"
+                    }
+                }
+            },
+            "icons" : {
+                "ios" : {
+                    "appstore" : "icons/1024x1024.png",
+                    "iphone" : {
+                        "app@2x" : "icons/120x120.png",
+                        "app@3x" : "icons/180x180.png",
+                        "spotlight@2x" : "icons/80x80.png",
+                        "spotlight@3x" : "icons/120x120.png",
+                        "settings@2x" : "icons/58x58.png",
+                        "settings@3x" : "icons/87x87.png",
+                        "notification@2x" : "icons/40x40.png",
+                        "notification@3x" : "icons/60x60.png"
+                    },
+                    "ipad" : {
+                        "app" : "icons/76x76.png",
+                        "app@2x" : "icons/152x152.png",
+                        "proapp@2x" : "icons/167x167.png",
+                        "spotlight" : "icons/40x40.png",
+                        "spotlight@2x" : "icons/80x80.png",
+                        "settings" : "icons/29x29.png",
+                        "settings@2x" : "icons/58x58.png",
+                        "notification" : "icons/20x20.png",
+                        "notification@2x" : "icons/40x40.png"
+                    }
+                },
+                "android" : {
+                    "hdpi" : "icons/72x72.png",
+                    "xhdpi" : "icons/96x96.png",
+                    "xxhdpi" : "icons/144x144.png",
+                    "xxxhdpi" : "icons/192x192.png"
+                }
+            },
+            "splashscreen" : {
+                "useOriginalMsgbox" : true
+            }
+        }
+    },
+    /* 快应用特有相关 */
+    "quickapp" : {},
+    /* 小程序特有相关 */
+    "mp-weixin" : {
+        "appid" : "wx491b46f743593e0c",
+        "setting" : {
+            "urlCheck" : false,
+            "minified" : true,
+            "postcss" : false,
+            "es6" : true,
+            "enhance" : true
+        },
+        "usingComponents" : true,
+        "permission" : {
+            "subPackages" : true
+        },
+        // 关键:关闭或调整优化选项
+        "optimization" : {
+            "subPackages" : true
+        },
+        // 添加这个配置
+        "runmode" : "libIsolate"
+    },
+    "mp-alipay" : {
+        "usingComponents" : true
+    },
+    "mp-baidu" : {
+        "usingComponents" : true
+    },
+    "mp-toutiao" : {
+        "usingComponents" : true
+    },
+    "uniStatistics" : {
+        "enable" : false
+    },
+    "vueVersion" : "3",
+    "h5" : {
+        "router" : {
+            "mode" : "history",
+            "base" : "/"
+        },
+        "title" : "小白鸽",
+        "devServer" : {
+            "https" : false,
+            "port" : 8090
+        },
+        "sdkConfigs" : {
+            "maps" : {}
+        }
+    },
+    "locale" : "zh-Hans",
+    "app-harmony" : {
+        "distribute" : {
+            "bundleName" : "net.yshan.signalhive",
+            "icons" : {
+                "foreground" : "icons/1024x1024.png",
+                "background" : "icons/1024x1024.png"
+            },
+            "splashScreens" : {
+                "startWindowIcon" : "icons/180x180.png"
+            },
+            "modules" : {
+                "uni-payment" : {
+                    "alipay" : {},
+                    "wxpay" : {},
+                    "huawei" : {}
+                },
+                "uni-push" : {},
+                "uni-oauth" : {
+                    "weixin" : {
+                        "appid" : "wx6117c51e4cc9d8fb"
+                    },
+                    "huawei" : {}
+                },
+                "uni-share" : {
+                    "weixin" : {
+                        "appid" : "wx6117c51e4cc9d8fb"
+                    }
+                }
+            },
+            "targetSdkVersion" : "6.0.0(20)",
+            "signingConfigs" : {
+                "default" : {
+                    "certpath" : "/Users/user/Library/Application Support/HBuilder X/extensions/launcher/agc-certs/1795072364915.cer",
+                    "keyAlias" : "debugKey",
+                    "keyPassword" : "0000001B2A799BFC804F5DB40E226F5B515249A6E2C0D01831935191DF6BBB314318883DC8A85E9261ED59",
+                    "profile" : "/Users/user/Library/Application Support/HBuilder X/extensions/launcher/agc-certs/1795072364915.p7b",
+                    "signAlg" : "SHA256withECDSA",
+                    "storeFile" : "/Users/user/Library/Application Support/HBuilder X/extensions/launcher/agc-certs/1795072364915.p12",
+                    "storePassword" : "0000001B2A799BFC804F5DB40E226F5B515249A6E2C0D01831935191DF6BBB314318883DC8A85E9261ED59"
+                },
+                "release" : {
+                    "certpath" : "/Users/user/期货/信号蜂巢/App/HarmonyOS/prod/signalhive_prod.cer",
+                    "keyAlias" : "signalhive_alias",
+                    "keyPassword" : "0000001CCDB0F2FD267A0402492E20D5AD5DD3CA0319F4BC0A9DA5FE16F565C630A5950D8505C407E9C98602",
+                    "profile" : "/Users/user/期货/信号蜂巢/App/HarmonyOS/prod/signalhive_prodRelease.p7b",
+                    "signAlg" : "SHA256withECDSA",
+                    "storeFile" : "/Users/user/期货/信号蜂巢/App/HarmonyOS/prod/signalhive_prod.p12",
+                    "storePassword" : "0000001CEDB340D319D8A68A25D43CAADE866D0EB5C83D7F16C788BADFAE9B53149789A4C7CE9206C2C61610"
+                }
+            }
+        }
+    },
+    "mp-harmony" : {
+        "distribute" : {
+            "bundleName" : "com.atomicservice.6917606329763667496",
+            "signingConfigs" : {
+                "default" : {
+                    "certpath" : "/Users/user/Library/Application Support/HBuilder X/extensions/launcher/agc-certs/1780036071682.cer",
+                    "keyAlias" : "debugKey",
+                    "keyPassword" : "0000001B49A0E490D2A27F912BA536D9B7FE5A6AFB582FA695F960E77B5A26DC4A260D628199F1D8801638",
+                    "profile" : "/Users/user/Library/Application Support/HBuilder X/extensions/launcher/agc-certs/1780072546540.p7b",
+                    "signAlg" : "SHA256withECDSA",
+                    "storeFile" : "/Users/user/Library/Application Support/HBuilder X/extensions/launcher/agc-certs/1780036071682.p12",
+                    "storePassword" : "0000001B49A0E490D2A27F912BA536D9B7FE5A6AFB582FA695F960E77B5A26DC4A260D628199F1D8801638"
+                }
+            }
+        }
+    },
+    "_spaceID" : "mp-ae563938-edc6-4457-919c-6272b46532ec"
+}

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.yshan.push.translate.mapper.TranslateUsageMapper">
+
+  <resultMap id="translateUsageMap" type="com.yshan.push.translate.entity.TranslateUsage">
+                  <id property="id" column="id"/>
+                        <result property="configId" column="config_id"/>
+                        <result property="code" column="code"/>
+                        <result property="periodKey" column="period_key"/>
+                        <result property="usedAmount" column="used_amount"/>
+                        <result property="exhausted" column="exhausted"/>
+                        <result property="createdTime" column="created_time"/>
+                        <result property="updatedTime" column="updated_time"/>
+                        <result property="deleteMark" column="delete_mark"/>
+            </resultMap>
+
+<!--  <insert id="addUsedAmount">-->
+<!--    INSERT INTO tb_translate_usage-->
+<!--      (config_id, code, period_key, used_amount, exhausted, delete_mark)-->
+<!--    VALUES-->
+<!--      (#{configId}, #{code}, #{periodKey}, #{amount}, 0, 0)-->
+<!--    ON DUPLICATE KEY UPDATE-->
+<!--      used_amount = used_amount + #{amount}-->
+<!--  </insert>-->
+
+<!--  <insert id="markExhausted">-->
+<!--    INSERT INTO tb_translate_usage-->
+<!--      (config_id, code, period_key, used_amount, exhausted, delete_mark)-->
+<!--    VALUES-->
+<!--      (#{configId}, #{code}, #{periodKey}, 0, 1, 0)-->
+<!--    ON DUPLICATE KEY UPDATE-->
+<!--      exhausted = 1-->
+<!--  </insert>-->
+</mapper>

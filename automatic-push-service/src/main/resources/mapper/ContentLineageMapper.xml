@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.yshan.push.mapper.ContentLineageMapper">
+
+  <resultMap id="contentLineageMap" type="com.yshan.push.entity.ContentLineage">
+                  <id property="id" column="id"/>
+                        <result property="tenantId" column="tenant_id"/>
+                        <result property="draftId" column="draft_id"/>
+                        <result property="ingestItemId" column="ingest_item_id"/>
+                        <result property="sourceUrl" column="source_url"/>
+                        <result property="sourceTitle" column="source_title"/>
+                        <result property="promptSummary" column="prompt_summary"/>
+                        <result property="aiModel" column="ai_model"/>
+                        <result property="confirmedBy" column="confirmed_by"/>
+                        <result property="confirmedTime" column="confirmed_time"/>
+                        <result property="createdTime" column="created_time"/>
+                        <result property="updatedTime" column="updated_time"/>
+                        <result property="deleteMark" column="delete_mark"/>
+            </resultMap>
+</mapper>

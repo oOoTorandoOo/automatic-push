@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "$string:app_name"
+    },
+    {
+      "name": "Reason_TRACKING",
+      "value": "用于生成设备标识，以便向您推送策略与信号提醒，并保障账号安全。该标识仅在您使用应用期间使用，不会用于跨应用跟踪。"
+    }
+  ]
+}

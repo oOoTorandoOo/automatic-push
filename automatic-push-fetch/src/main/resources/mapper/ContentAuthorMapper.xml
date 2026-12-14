@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.yshan.push.assets.mapper.ContentAuthorMapper">
+
+  <resultMap id="contentAuthorMap" type="com.yshan.push.assets.entity.ContentAuthor">
+                  <id property="id" column="id"/>
+                        <result property="authorId" column="author_id"/>
+                        <result property="username" column="username"/>
+                        <result property="displayName" column="display_name"/>
+                        <result property="plateformType" column="plateform_type"/>
+                        <result property="favouritesCount" column="favourites_count"/>
+                        <result property="followingsCount" column="followings_count"/>
+                        <result property="followersCount" column="followers_count"/>
+                        <result property="tweesCount" column="twees_count"/>
+                        <result property="mediaCount" column="media_count"/>
+                        <result property="isProtected" column="is_protected"/>
+                        <result property="location" column="location"/>
+                        <result property="status" column="status"/>
+                        <result property="profileImageUrl" column="profile_image_url"/>
+                        <result property="verified" column="verified"/>
+                        <result property="description" column="description"/>
+                        <result property="createdAt" column="created_at"/>
+                        <result property="createdTime" column="created_time"/>
+                        <result property="updatedTime" column="updated_time"/>
+                        <result property="deleteMark" column="delete_mark"/>
+            </resultMap>
+</mapper>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.yshan.push.mapper.PublishJobMapper">
+
+  <resultMap id="publishJobMap" type="com.yshan.push.entity.PublishJob">
+                  <id property="id" column="id"/>
+                        <result property="tenantId" column="tenant_id"/>
+                        <result property="draftId" column="draft_id"/>
+                        <result property="channelAccountId" column="channel_account_id"/>
+                        <result property="platformCode" column="platform_code"/>
+                        <result property="contentSnapshot" column="content_snapshot"/>
+                        <result property="contentHash" column="content_hash"/>
+                        <result property="publishType" column="publish_type"/>
+                        <result property="scheduledTime" column="scheduled_time"/>
+                        <result property="status" column="status"/>
+                        <result property="retryCount" column="retry_count"/>
+                        <result property="maxRetry" column="max_retry"/>
+                        <result property="lastErrorMsg" column="last_error_msg"/>
+                        <result property="publishedTime" column="published_time"/>
+                        <result property="platformPostId" column="platform_post_id"/>
+                        <result property="platformPostUrl" column="platform_post_url"/>
+                        <result property="createdBy" column="created_by"/>
+                        <result property="createdTime" column="created_time"/>
+                        <result property="updatedTime" column="updated_time"/>
+                        <result property="deleteMark" column="delete_mark"/>
+            </resultMap>
+</mapper>

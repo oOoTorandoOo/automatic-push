@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.yshan.push.assets.mapper.ContentAssetsMapper">
+
+  <resultMap id="contentAssetsMap" type="com.yshan.push.assets.entity.ContentAssets">
+                  <id property="id" column="id"/>
+                        <result property="sourceId" column="source_id"/>
+                        <result property="itemUid" column="item_uid"/>
+                        <result property="contentHash" column="content_hash"/>
+                        <result property="type" column="type"/>
+                        <result property="title" column="title"/>
+                        <result property="summary" column="summary"/>
+                        <result property="content" column="content"/>
+                        <result property="orginl" column="orginl"/>
+                        <result property="sourceUrl" column="source_url"/>
+                        <result property="authorId" column="author_id"/>
+                        <result property="authorName" column="author_name"/>
+                        <result property="language" column="language"/>
+                        <result property="tags" column="tags"/>
+                        <result property="replyCount" column="reply_count"/>
+                        <result property="likeCount" column="like_count"/>
+                        <result property="retweetCount" column="retweet_count"/>
+                        <result property="contentType" column="content_type"/>
+                        <result property="publishedTime" column="published_time"/>
+                        <result property="fetchedTime" column="fetched_time"/>
+                        <result property="status" column="status"/>
+                        <result property="tenantId" column="tenant_id"/>
+                        <result property="createdBy" column="created_by"/>
+                        <result property="createdTime" column="created_time"/>
+                        <result property="updatedTime" column="updated_time"/>
+                        <result property="deleteMark" column="delete_mark"/>
+            </resultMap>
+
+      <select id="selectContentAssets" resultType="com.yshan.push.assets.vo.ContentAssetVO">
+            select ca.id, ca.id as assetsId, s.source_name as sourceName, ca.source_id as sourceId, ca.title as title,
+                   ca.summary as summary, ca.content as content, ca.type as type,
+            ca.author_id as authorId, ca.author_name as authorName ,ca.language, ca.tags, ca.source_url as sourceUrl,
+            ca.like_count as likeCount, ca.retweet_count as retweetCount, ca.reply_count as replyCount,
+            ca.content_type as contentType, ca.published_time as publishedTime
+            from tb_content_assets ca, tb_content_source s
+            where ca.source_id = s.id
+            and ca.delete_mark = 0
+            <if test="param.authorId != null and param.authorId != ''">
+                  and ca.author_id = #{param.authorId}
+            </if>
+            <if test="param.tags != null and param.tags != ''">
+                  and ca.tags LIKE CONCAT('%', #{param.tags}, '%')
+            </if>
+            <choose>
+                  <when test="param.sourceId != null and param.sourceId != ''">
+                        and FIND_IN_SET(ca.source_id, #{param.sourceId})
+                  </when>
+                  <otherwise>
+                        and ca.source_id in(
+                        SELECT id from tb_content_source
+                        where is_open = 1 and status = 1
+                        <if test="param.tenantId != null and param.tenantId > 0">
+                              UNION all
+                              SELECT cs.id from tb_content_source cs, tb_user_content_source us
+                              where cs.id = us.source_id and us.tenant_id = #{param.tenantId} and us.status = 1
+                        </if>
+                        )
+                  </otherwise>
+            </choose>
+            order by ca.published_time desc, ca.id desc
+
+      </select>
+
+</mapper>

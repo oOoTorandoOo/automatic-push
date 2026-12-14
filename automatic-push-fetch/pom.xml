@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <parent>
+        <groupId>com.yshan.push</groupId>
+        <artifactId>automatic-push</artifactId>
+        <version>1.0.0-SNAPSHOT</version>
+    </parent>
+
+    <artifactId>automatic-push-fetch</artifactId>
+    <packaging>jar</packaging>
+
+    <description>自动推送拉取内容源模块</description>
+
+    <dependencies>
+
+        <!-- mysql 5.x-->
+        <dependency>
+            <groupId>mysql</groupId>
+            <artifactId>mysql-connector-java</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.yshan</groupId>
+            <artifactId>fx-common-core</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.yshan</groupId>
+            <artifactId>fx-common-feign</artifactId>
+        </dependency>
+
+        <!--外网接口模块-->
+        <dependency>
+            <groupId>com.yshan.external</groupId>
+            <artifactId>yctp-external-api</artifactId>
+            <version>1.0.0-SNAPSHOT</version>
+        </dependency>
+
+        <dependency>
+            <groupId>cn.hutool</groupId>
+            <artifactId>hutool-crypto</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>cn.hutool</groupId>
+            <artifactId>hutool-http</artifactId>
+        </dependency>
+
+        <!-- RSS / Atom 解析 -->
+        <dependency>
+            <groupId>com.rometools</groupId>
+            <artifactId>rome</artifactId>
+            <version>2.1.0</version>
+        </dependency>
+        <!--日志处理-->
+        <dependency>
+            <groupId>com.yshan</groupId>
+            <artifactId>fx-common-log</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.yshan</groupId>
+            <artifactId>fx-common-data</artifactId>
+        </dependency>
+        <!--swagger-->
+        <dependency>
+            <groupId>com.yshan</groupId>
+            <artifactId>fx-common-swagger</artifactId>
+        </dependency>
+        <!--文件系统-->
+        <dependency>
+            <groupId>com.yshan</groupId>
+            <artifactId>fx-common-oss</artifactId>
+        </dependency>
+
+        <!--spring security 、oauth、jwt依赖-->
+        <dependency>
+            <groupId>com.yshan</groupId>
+            <artifactId>fx-common-security</artifactId>
+        </dependency>
+
+        <!--mybatis-->
+        <dependency>
+            <groupId>com.baomidou</groupId>
+            <artifactId>mybatis-plus-boot-starter</artifactId>
+        </dependency>
+        <!-- druid 连接池 -->
+        <dependency>
+            <groupId>com.alibaba</groupId>
+            <artifactId>druid-spring-boot-starter</artifactId>
+        </dependency>
+
+
+        <dependency>
+            <groupId>us.codecraft</groupId>
+            <artifactId>webmagic-core</artifactId>
+            <version>0.9.1</version>
+            <exclusions>
+                <!-- BOM 将 commons-lang3 管理为 3.5，缺少 JavaVersion.JAVA_11，
+                     会导致 HttpClientGenerator 抛 NoSuchFieldError: JAVA_11 -->
+                <exclusion>
+                    <groupId>org.apache.commons</groupId>
+                    <artifactId>commons-lang3</artifactId>
+                </exclusion>
+            </exclusions>
+        </dependency>
+        <dependency>
+            <groupId>us.codecraft</groupId>
+            <artifactId>webmagic-extension</artifactId>
+            <version>0.9.1</version>
+            <exclusions>
+                <exclusion>
+                    <groupId>org.apache.commons</groupId>
+                    <artifactId>commons-lang3</artifactId>
+                </exclusion>
+            </exclusions>
+        </dependency>
+        <!-- webmagic 0.9.1 需要 JavaVersion.JAVA_11（commons-lang3 >= 3.8） -->
+        <dependency>
+            <groupId>org.apache.commons</groupId>
+            <artifactId>commons-lang3</artifactId>
+            <version>3.12.0</version>
+        </dependency>
+
+
+    </dependencies>
+</project>

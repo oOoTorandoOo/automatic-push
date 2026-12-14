@@ -1,0 +1,7 @@
+{
+  "name": "UniPush2",
+  "dependencies": {},
+  "extensions": {
+    "uni-cloud-push": {}
+  }
+}

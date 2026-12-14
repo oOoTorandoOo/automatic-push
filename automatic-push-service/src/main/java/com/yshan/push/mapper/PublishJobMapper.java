@@ -1,0 +1,16 @@
+package com.yshan.push.mapper;
+
+import com.yshan.common.data.datascope.FxBaseMapper;
+import org.apache.ibatis.annotations.Mapper;
+import com.yshan.push.entity.PublishJob;
+
+/**
+ * 发布任务表
+ *
+ * @author Liuzl
+ * @date 2026-11-23 16:46:50
+ */
+@Mapper
+public interface PublishJobMapper extends FxBaseMapper<PublishJob> {
+
+}

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.yshan.push.mapper.ChannelAccountMapper">
+
+    <resultMap id="channelAccountMap" type="com.yshan.push.entity.ChannelAccount">
+      <id property="id" column="id"/>
+      <result property="tenantId" column="tenant_id"/>
+      <result property="userId" column="user_id"/>
+      <result property="platformCode" column="platform_code"/>
+      <result property="platformUserId" column="platform_user_id"/>
+      <result property="platformNickname" column="platform_nickname"/>
+      <result property="platformUsername" column="platform_username"/>
+      <result property="avatarUrl" column="avatar_url"/>
+      <result property="clientId" column="client_id"/>
+      <result property="clientSecret" column="client_secret"/>
+      <result property="authType" column="auth_type"/>
+      <result property="accessTokenEnc" column="access_token_enc"/>
+      <result property="refreshTokenEnc" column="refresh_token_enc"/>
+      <result property="tokenExpireTime" column="token_expire_time"/>
+      <result property="scope" column="scope"/>
+      <result property="authorizedTime" column="authorized_time"/>
+      <result property="status" column="status"/>
+      <result property="createdTime" column="created_time"/>
+      <result property="updatedTime" column="updated_time"/>
+      <result property="deleteMark" column="delete_mark"/>
+    </resultMap>
+</mapper>

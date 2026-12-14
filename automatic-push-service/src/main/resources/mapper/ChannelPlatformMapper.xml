@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.yshan.push.mapper.ChannelPlatformMapper">
+
+  <resultMap id="channelPlatformMap" type="com.yshan.push.entity.ChannelPlatform">
+    <id property="id" column="id"/>
+    <result property="tenantId" column="tenant_id"/>
+    <result property="platformCode" column="platform_code"/>
+    <result property="platformName" column="platform_name"/>
+    <result property="authType" column="auth_type"/>
+    <result property="authorizeUrl" column="authorize_url"/>
+    <result property="tokenUrl" column="token_url"/>
+    <result property="revokeUrl" column="revoke_url"/>
+    <result property="scope" column="scope"/>
+    <result property="pkceRequired" column="pkce_required"/>
+    <result property="implStatus" column="impl_status"/>
+    <result property="sortOrder" column="sort_order"/>
+    <result property="status" column="status"/>
+    <result property="remark" column="remark"/>
+    <result property="createdTime" column="created_time"/>
+    <result property="updatedTime" column="updated_time"/>
+    <result property="deleteMark" column="delete_mark"/>
+  </resultMap>
+</mapper>

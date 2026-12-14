@@ -1,0 +1,35 @@
+{
+    "version": "1",
+    "prompt": "template",
+    "title": "服务协议和隐私政策",
+    "message": "请你务必审慎阅读、充分理解《服务协议》和《隐私政策》各条款。为向你提供服务，我们需要收集设备标识、操作日志等信息，用于保障账号与服务安全、分析并优化应用性能。<br/>你可阅读<a href=\"https://m.signalhive.com.cn/packages/pages/agreement/service_agreement\">《服务协议》</a>和<a href=\"https://m.signalhive.com.cn/packages/pages/agreement/privacy_agreement\">《隐私政策》</a>了解详细信息。如果你同意，请点击“同意”开始使用；如果你不同意，请点击“不同意”。",
+    "buttonAccept": "同意",
+    "buttonRefuse": "不同意",
+    "hrefLoader": "system",
+    "backToExit": "true",
+    "second": {
+        "title": "温馨提示",
+        "message": "你需要同意<a href=\"https://m.signalhive.com.cn/packages/pages/agreement/service_agreement\">《服务协议》</a>和<a href=\"https://m.signalhive.com.cn/packages/pages/agreement/privacy_agreement\">《隐私政策》</a>后才能使用本应用。若仍不同意，将退出应用。",
+        "buttonAccept": "同意",
+        "buttonRefuse": "退出应用"
+    },
+    "disagreeMode": {
+        "support": false,
+        "loadNativePlugins": false,
+        "visitorEntry": false,
+        "showAlways": false
+    },
+    "styles": {
+        "backgroundColor": "#FFFFFF",
+        "borderRadius": "8px",
+        "title": {
+            "color": "#1A1A1A"
+        },
+        "buttonAccept": {
+            "color": "#1A1A1A"
+        },
+        "buttonRefuse": {
+            "color": "#333333"
+        }
+    }
+}

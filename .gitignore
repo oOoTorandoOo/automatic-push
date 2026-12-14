@@ -1,0 +1,56 @@
+# maven ignore
+target/
+logs/
+temp/
+*.jar
+!.mvn/wrapper/*
+*.war
+*.zip
+*.tar
+*.tar.gz
+
+# eclipse ignore
+.settings/
+.externalToolBuilders/
+.project
+.classpath
+**/.class
+
+# idea ignore
+.idea/
+*.ipr
+*.iml
+*.iws
+
+
+# temp ignore
+*.con
+*.log
+*.cache
+*.diff
+*.patch
+*.tmp
+*.springBeans
+#.*.bat
+*.con
+.vscode/
+
+#**/bin/**
+
+# system ignore
+.DS_Store
+Thumbs.db
+
+**/**/.factorypath
+*.versionsBackup
+
+#vue
+node_modules
+uni_modules
+.DS_Store
+dist
+unpackage
+dist-ssr
+coverage
+*.local
+doc
